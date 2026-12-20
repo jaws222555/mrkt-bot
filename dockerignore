@@ -1,0 +1,8 @@
+.env
+*.db
+__pycache__
+.venv
+*.bat
+.git
+README.md
+fly.toml
